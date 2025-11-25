@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ymir Giant’s Clean | Limpieza Industrial de Alto Nivel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f172a', // Azul oscuro profundo (Representando la fuerza de Ymir)
+                        accent: '#0ea5e9',  // Azul hielo/eléctrico (Limpieza y tecnología)
+                        light: '#f8fafc',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            /* Fondo industrial con filtro oscuro */
+            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.75)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Efecto Parallax simple */
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="font-sans text-slate-700 bg-light antialiased">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i class="fa-solid fa-mountain text-3xl text-accent mr-2"></i> <div class="flex flex-col justify-center">
+                        <span class="font-black text-xl md:text-2xl text-primary leading-none tracking-tighter">YMIR</span>
+                        <span class="text-[0.65rem] md:text-xs font-bold text-accent tracking-[0.2em] uppercase">Giant’s Clean</span>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex space-x-8">
+                    <a href="#servicios" class="text-slate-600 hover:text-accent font-medium transition hover:-translate-y-0.5">Servicios</a>
+                    <a href="#nosotros" class="text-slate-600 hover:text-accent font-medium transition hover:-translate-y-0.5">Nosotros</a>
+                    <a href="#proyectos" class="text-slate-600 hover:text-accent font-medium transition hover:-translate-y-0.5">Proyectos</a>
+                </div>
+                <div class="hidden md:flex">
+                    <a href="#contacto" class="bg-primary hover:bg-accent text-white px-6 py-2 rounded-full font-semibold transition-all duration-300 shadow-lg hover:shadow-accent/50 transform hover:-translate-y-1">
+                        Cotizar Ahora
+                    </a>
+                </div>
+                
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="md:hidden hidden bg-white border-t border-slate-100 absolute w-full shadow-xl" id="mobile-menu">
+            <div class="px-4 pt-2 pb-4 space-y-1">
+                <a href="#servicios" class="block px-3 py-3 text-base font-medium text-slate-700 hover:bg-slate-50 rounded-md">Servicios</a>
+                <a href="#nosotros" class="block px-3 py-3 text-base font-medium text-slate-700 hover:bg-slate-50 rounded-md">Nosotros</a>
+                <a href="#contacto" class="block px-3 py-3 text-base font-bold text-accent bg-blue-50 rounded-md mt-2">Solicitar Cotización</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-screen flex items-center justify-center text-center px-4 relative">
+        <div class="max-w-5xl mx-auto text-white animate-fade-in-up">
+            <span class="bg-white/10 backdrop-blur-sm border border-white/20 text-sky-300 px-4 py-1 rounded-full text-xs md:text-sm font-bold uppercase tracking-widest mb-6 inline-block shadow-lg">
+                <i class="fa-solid fa-check-circle mr-2"></i>Limpieza Industrial Certificada
+            </span>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black mb-6 leading-tight tracking-tight">
+                PODER <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-cyan-200">GIGANTE</span><br>
+                DETALLE EXACTO
+            </h1>
+            <p class="text-lg md:text-2xl text-slate-300 mb-10 font-light max-w-3xl mx-auto leading-relaxed">
+                En <strong>Ymir Giant’s Clean</strong> enfrentamos los retos más grandes. Limpieza especializada para naves industriales, maquinaria pesada y entornos de alto riesgo.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contacto" class="bg-accent hover:bg-white hover:text-primary text-white px-8 py-4 rounded-lg font-bold text-lg transition-all duration-300 shadow-[0_0_20px_rgba(14,165,233,0.5)]">
+                    Iniciar Proyecto
+                </a>
+                <a href="#servicios" class="group bg-transparent border-2 border-slate-500 hover:border-white text-slate-300 hover:text-white px-8 py-4 rounded-lg font-bold text-lg transition-all duration-300">
+                    Explorar Servicios <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition"></i>
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce text-slate-400">
+            <i class="fa-solid fa-chevron-down text-2xl"></i>
+        </div>
+    </header>
+
+    <section class="bg-white py-16 border-b border-slate-100 relative z-10 -mt-8 rounded-t-3xl mx-2 md:mx-8 shadow-2xl lg:mx-16">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-slate-100">
+            <div class="p-4">
+                <i class="fa-solid fa-helmet-safety text-accent text-3xl mb-2"></i>
+                <p class="text-4xl font-black text-primary">15+</p>
+                <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mt-1">Años de Experiencia</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-industry text-accent text-3xl mb-2"></i>
+                <p class="text-4xl font-black text-primary">500+</p>
+                <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mt-1">Plantas Atendidas</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-award text-accent text-3xl mb-2"></i>
+                <p class="text-4xl font-black text-primary">ISO</p>
+                <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mt-1">Normativa 9001</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-clock text-accent text-3xl mb-2"></i>
+                <p class="text-4xl font-black text-primary">24/7</p>
+                <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mt-1">Disponibilidad</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-accent font-bold tracking-widest uppercase text-sm mb-2">Nuestras Capacidades</h2>
+                <p class="text-4xl md:text-5xl font-black text-primary tracking-tight">
+                    Soluciones a Escala Industrial
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 group overflow-hidden border border-slate-100">
+                    <div class="h-56 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-primary mb-3 group-hover:text-accent transition">Maquinaria Pesada</h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">Desengrase profundo y restauración estética de activos fijos sin interrumpir su línea de producción.</p>
+                        <ul class="text-sm text-slate-500 space-y-2 mb-6">
+                            <li><i class="fa-solid fa-check text-accent mr-2"></i>Limpieza Criogénica</li>
+                            <li><i class="fa-solid fa-check text-accent mr-2"></i>Desengrase Químico</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-primary text-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 group overflow-hidden transform md:-translate-y-4 border border-primary">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700 opacity-90">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-white mb-3">Naves y Alturas</h3>
+                        <p class="text-slate-300 mb-6 leading-relaxed">Nuestros especialistas certificados en trabajos de altura limpian estructuras, techumbres y luminarias.</p>
+                         <ul class="text-sm text-slate-300 space-y-2 mb-6">
+                            <li><i class="fa-solid fa-check text-accent mr-2"></i>Plataformas de Elevación</li>
+                            <li><i class="fa-solid fa-check text-accent mr-2"></i>Limpieza de Estructuras</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 group overflow-hidden border border-slate-100">
+                    <div class="h-56 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-primary mb-3 group-hover:text-accent transition">Gestión Ambiental</h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">Recolección y manejo de residuos post-limpieza cumpliendo estrictamente con la normativa ambiental vigente.</p>
+                        <ul class="text-sm text-slate-500 space-y-2 mb-6">
+                            <li><i class="fa-solid fa-check text-accent mr-2"></i>Residuos Peligrosos</li>
+                            <li><i class="fa-solid fa-check text-accent mr-2"></i>Certificados de Disposición</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 bg-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20" style="background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-accent/20 rounded-full blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto px-4 relative z-10 grid md:grid-cols-2 gap-16 items-center">
+            <div class="text-left">
+                <h2 class="text-4xl md:text-5xl font-black text-white mb-6">¿Un reto gigante? <br><span class="text-accent">Lo hacemos pequeño.</span></h2>
+                <p class="text-slate-300 mb-8 text-lg leading-relaxed">
+                    En <strong>Ymir Giant’s Clean</strong> entendemos que cada hora de inactividad cuesta. Solicita una visita técnica hoy y recibe un plan de acción en menos de 48 horas.
+                </p>
+                <div class="flex items-center space-x-4 text-white mb-8">
+                    <div class="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm text-slate-400">Llámanos directamente</p>
+                        <p class="font-bold text-xl">+52 (55) 1234 5678</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white p-8 md:p-10 rounded-2xl shadow-2xl">
+                <h3 class="text-2xl font-bold text-primary mb-6">Solicitar Cotización</h3>
+                <form class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">Empresa</label>
+                        <input type="text" class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-accent focus:border-accent outline-none transition bg-slate-50" placeholder="Nombre Comercial">
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1">Contacto</label>
+                            <input type="text" class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-accent focus:border-accent outline-none transition bg-slate-50" placeholder="Su nombre">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1">Teléfono</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-accent focus:border-accent outline-none transition bg-slate-50" placeholder="Móvil / Oficina">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">Servicio de Interés</label>
+                        <select class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-accent focus:border-accent outline-none transition bg-slate-50 text-slate-600">
+                            <option>Limpieza de Naves Industriales</option>
+                            <option>Limpieza de Maquinaria</option>
+                            <option>Gestión de Residuos</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+                    <button type="button" class="w-full bg-primary hover:bg-slate-800 text-white font-bold py-4 rounded-lg transition-all shadow-lg mt-4 flex justify-center items-center group">
+                        Enviar Solicitud <i class="fa-solid fa-paper-plane ml-2 group-hover:translate-x-1 transition"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="flex items-center mb-6">
+                    <i class="fa-solid fa-mountain text-2xl text-accent mr-2"></i>
+                    <div>
+                        <span class="font-black text-xl text-white leading-none">YMIR</span>
+                        <span class="text-[0.6rem] font-bold text-accent tracking-[0.2em] uppercase block">Giant’s Clean</span>
+                    </div>
+                </div>
+                <p class="text-slate-500 max-w-xs mb-6">Estándares de limpieza titánicos para la industria moderna. Seguridad, eficiencia y responsabilidad ambiental en cada proyecto.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-accent hover:text-white transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-accent hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-accent hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-6 text-lg">Enlaces Rápidos</h4>
+                <ul class="space-y-3">
+                    <li><a href="#nosotros" class="hover:text-accent transition flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-slate-600"></i> Nosotros</a></li>
+                    <li><a href="#servicios" class="hover:text-accent transition flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-slate-600"></i> Servicios</a></li>
+                    <li><a href="#proyectos" class="hover:text-accent transition flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-slate-600"></i> Galería</a></li>
+                    <li><a href="#contacto" class="hover:text-accent transition flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-slate-600"></i> Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold mb-6 text-lg">Contacto</h4>
+                <p class="mb-3 flex items-start"><i class="fa-solid fa-location-dot mt-1 mr-3 text-accent"></i> Naucalpan de Juárez, <br>Edo. Méx.</p>
+                <p class="mb-3"><i class="fa-solid fa-phone mr-3 text-accent"></i> +52 (55) 1234-5678</p>
+                <p><i class="fa-solid fa-envelope mr-3 text-accent"></i> info@ymirgiant.com</p>
+            </div>
+        </div>
+        
+        <div class="border-t border-slate-800 pt-8 text-center text-sm">
+            <p>&copy; 2025 Ymir Giant’s Clean. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica del menú móvil
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Cerrar menú móvil al hacer click en un enlace
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
